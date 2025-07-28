@@ -78,6 +78,6 @@ def generate_launch_description():
         gazebo,
         spawn_entity,
         joint_broad_spawner,  # No delay — joint states should always be first
-        diff_drive_spawner,
-        # line_cont_spawner
+        # diff_drive_spawner,
+        line_cont_spawner
     ])
